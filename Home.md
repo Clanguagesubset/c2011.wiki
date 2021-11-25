@@ -2,6 +2,8 @@ Welcome to the c2011 wiki!
 
 C言語国際規格 ISO/IEC 9899 C2011原案N1570 
 
+http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf
+
 コンパイルした記録の一覧
 
 
